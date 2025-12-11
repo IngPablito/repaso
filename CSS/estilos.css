@@ -1,0 +1,30 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: beige;
+    padding: 20px;
+}
+
+h2{
+    color: brown;
+    text-align: center;
+}
+
+.caja{
+    background: moccasin;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 2px solid #666;
+}
+
+th, td{
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #333;
+}

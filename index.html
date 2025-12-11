@@ -1,0 +1,72 @@
+<html>
+    
+    <head>
+        <meta charset="UTF-8">
+        <title>Repaso Final</title>
+        <link rel="stylesheet" href="CSS/estilos.css">
+    </head>
+    <body>
+        <div class = "caja">
+            <h2>Gestión de Autores</h2>
+
+            <label>Cedula: </label>
+            <input type="text" id="autCedula">
+            <label>Nombre: </label>
+            <input type="text" id="autNombre">
+            <label>Apellido: </label>
+            <input type="text" id="autApellido">
+            <button onclick="guardarAutor()">Guardar</button>
+
+            <label>Buscar Autor: </label>
+            <input type="text" id="autBuscar">
+            <button onclick="buscarAutor()">Buscar</button>
+            <button onclick="listarAutores()">Ver Todos</button>
+
+            <table id="tablaAutores">
+                <thead>
+                    <tr>
+                        <th>CEDULA</th>
+                        <th>NOMBRE</th>
+                        <th>APELLIDO</th>
+                        <th>ACCIONES</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="caja">
+            <h2>Gestión de Libros</h2>
+
+            <label>Nombre: </label>
+            <input type="text" id="libNombre">
+            <label>Año: </label>
+            <input type="text" id="libAnio">
+            <label>Autor: </label>
+            <select id="libAutor">
+                <option value="">Selecciona un autor</option>
+            </select>
+            <button onclick="guardarLibro()">Guardar</button>
+
+            <label>Buscar Libro: </label>
+            <input type="text" id="libBuscar">
+            <button onclick="buscarLibro()">Buscar</button>
+            <button onclick="listarLibros()">Ver Todos</button>
+
+            <table id="tablaLibros">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>NOMBRE</th>
+                        <th>AÑO</th>
+                        <th>AUTOR</th>
+                        <th>ACCIONES</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <script src="funciones.js"></script>
+    </body>
+</html>
